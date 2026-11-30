@@ -1,0 +1,34 @@
+{
+  "patients": [
+    {"name":"Namukasa Aisha","gender":"Female","dob":"1994-03-12","phone":"+256772100111","email":"aisha.namukasa@example.com","address":"Bugema, Luweero","bloodGroup":"O+","allergies":"Penicillin"},
+    {"name":"Okello Brian","gender":"Male","dob":"1988-07-25","phone":"+256701200222","email":"brian.okello@example.com","address":"Nakawa, Kampala","bloodGroup":"A+","allergies":"None"},
+    {"name":"Nakato Grace","gender":"Female","dob":"2001-11-02","phone":"+256783300333","email":"grace.nakato@example.com","address":"Mukono Town","bloodGroup":"B+","allergies":"Dust"},
+    {"name":"Mugisha David","gender":"Male","dob":"1975-01-19","phone":"+256756400444","email":"david.mugisha@example.com","address":"Mbarara City","bloodGroup":"O-","allergies":"Aspirin"},
+    {"name":"Atim Sarah","gender":"Female","dob":"2015-05-08","phone":"+256774500555","email":"sarah.atim@example.com","address":"Gulu City","bloodGroup":"AB+","allergies":"None"},
+    {"name":"Kato Joseph","gender":"Male","dob":"1962-09-30","phone":"+256700600666","email":"joseph.kato@example.com","address":"Wakiso","bloodGroup":"A-","allergies":"Sulfa drugs"}
+  ],
+  "doctors": [
+    {"name":"Dr. Ssemakula Peter","specialization":"General Medicine","phone":"+256772010101","email":"p.ssemakula@carelink.ug","fee":30000,"status":"Available"},
+    {"name":"Dr. Nabirye Hellen","specialization":"Paediatrics","phone":"+256701020202","email":"h.nabirye@carelink.ug","fee":40000,"status":"Available"},
+    {"name":"Dr. Opio Charles","specialization":"Cardiology","phone":"+256783030303","email":"c.opio@carelink.ug","fee":80000,"status":"Available"},
+    {"name":"Dr. Achieng Mercy","specialization":"Gynaecology","phone":"+256756040404","email":"m.achieng@carelink.ug","fee":60000,"status":"On leave"},
+    {"name":"Dr. Mukasa Ronald","specialization":"Dentistry","phone":"+256774050505","email":"r.mukasa@carelink.ug","fee":50000,"status":"Available"}
+  ],
+  "appointments": [
+    {"patient":0,"doctor":0,"day":0,"time":"09:00","reason":"Persistent headache and fever","status":"Scheduled"},
+    {"patient":1,"doctor":2,"day":0,"time":"10:30","reason":"Chest pain follow-up","status":"Scheduled"},
+    {"patient":4,"doctor":1,"day":0,"time":"11:15","reason":"Child vaccination review","status":"Completed"},
+    {"patient":2,"doctor":4,"day":1,"time":"14:00","reason":"Tooth extraction consultation","status":"Scheduled"},
+    {"patient":3,"doctor":0,"day":-2,"time":"08:30","reason":"High blood pressure check","status":"Completed"},
+    {"patient":5,"doctor":2,"day":2,"time":"15:30","reason":"ECG and heart screening","status":"Scheduled"},
+    {"patient":2,"doctor":3,"day":-5,"time":"13:00","reason":"Antenatal check-up","status":"Cancelled"}
+  ],
+  "prescriptions": [
+    {"patient":0,"doctor":0,"medication":"Paracetamol 500mg","dosage":"1 tablet every 8 hours","duration":"5 days","notes":"Take after meals and drink plenty of water","day":0},
+    {"patient":1,"doctor":2,"medication":"Atenolol 50mg","dosage":"1 tablet once daily","duration":"30 days","notes":"Check blood pressure weekly","day":-7},
+    {"patient":4,"doctor":1,"medication":"Amoxicillin syrup","dosage":"5 ml twice daily","duration":"7 days","notes":"Shake the bottle before use","day":0},
+    {"patient":3,"doctor":0,"medication":"Amlodipine 5mg","dosage":"1 tablet every morning","duration":"30 days","notes":"Reduce salt in meals","day":-2},
+    {"patient":5,"doctor":2,"medication":"Atorvastatin 20mg","dosage":"1 tablet at night","duration":"60 days","notes":"Repeat lipid test after 8 weeks","day":-10},
+    {"patient":2,"doctor":0,"medication":"Ferrous sulfate 200mg","dosage":"1 tablet twice daily","duration":"30 days","notes":"Take with a vitamin C-rich fruit","day":-3}
+  ]
+}

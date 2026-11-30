@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CareLink Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <div class="brand"><span class="mark"></span>CareLink<small>Clinic</small></div>
+      <nav id="nav">
+        <button data-view="dashboard">Dashboard</button>
+        <button data-view="patients">Patients</button>
+        <button data-view="doctors">Doctors</button>
+        <button data-view="appointments">Appointments</button>
+        <button data-view="prescriptions">Prescriptions</button>
+      </nav>
+      <p class="credit">Tendo Gavas<br>BIT/BU/R/0011</p>
+    </aside>
+    <main>
+      <header class="top">
+        <div><h1 id="title"></h1><p id="sub"></p></div>
+        <button class="btn" id="addBtn">Add record</button>
+      </header>
+      <section id="view" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <dialog id="modal">
+    <form id="form" method="dialog">
+      <h2 id="mTitle"></h2>
+      <div class="grid" id="fields"></div>
+      <p class="err" id="err" hidden></p>
+      <div class="actions">
+        <button type="button" class="btn ghost" id="cancel">Cancel</button>
+        <button type="submit" class="btn" id="save">Save</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
